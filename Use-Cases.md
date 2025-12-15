@@ -19,7 +19,7 @@ Supporting/external services (optional in diagrams):
 
 ## Use-case diagrams
 
-The diagrams are placed first to provide a quick “big picture”, followed by the detailed use-case catalogue and traceability.
+> Note: GitHub Mermaid does **not** support `\n` inside node text. Use `<br/>` for line breaks.
 
 ### Diagram 1 — Resident (core usage)
 
@@ -34,7 +34,7 @@ flowchart LR
     UC_Join((Join neighborhood))
     UC_ViewNeighborhood((View neighborhood info))
 
-    UC_Profile((Manage resident profile\n(personal/health)))
+    UC_Profile((Manage resident profile<br/>(personal/health)))
     UC_Report((Report incident))
     UC_Map((View incidents map))
     UC_Details((View incident details))
@@ -42,7 +42,7 @@ flowchart LR
     UC_AuthList((Browse authorities))
     UC_AuthInfo((View authority info))
     UC_Chat((Chat with authority))
-    UC_Help((Request help\n(non-emergency)))
+    UC_Help((Request help<br/>(non-emergency)))
     UC_SOS((SOS emergency request))
 
     UC_Broadcast((Receive broadcast / alerts))
@@ -67,10 +67,10 @@ flowchart LR
   Authority --> UC_Help
   Authority --> UC_SOS
 
-  UC_Details -. "<<extend>>" .-> UC_Map
-  UC_Help -. "<<include>>" .-> UC_Chat
-  UC_SOS -. "<<include>>" .-> UC_Profile
-  UC_Help -. "<<include>>" .-> UC_Profile
+  UC_Details -. extend .-> UC_Map
+  UC_Help -. include .-> UC_Chat
+  UC_SOS -. include .-> UC_Profile
+  UC_Help -. include .-> UC_Profile
 ```
 
 ---
@@ -89,7 +89,7 @@ flowchart LR
 
     UC_Verify((Verify or remove incident))
     UC_Broadcast((Send broadcast message))
-    UC_EditAuthority((Edit authority information\n(in neighborhood)))
+    UC_EditAuthority((Edit authority information<br/>(in neighborhood)))
     UC_Roles((Promote / demote moderators))
   end
 
@@ -116,12 +116,12 @@ flowchart LR
     UC_Register((Register authority account))
     UC_Login((Log in))
 
-    UC_Map((View incidents map\n(filters, distance)))
+    UC_Map((View incidents map<br/>(filters, distance)))
     UC_Chat((Chat with resident))
 
     UC_Help((Handle help request))
     UC_SOS((Handle SOS request))
-    UC_ResidentInfo((View resident info\n(for SOS/help)))
+    UC_ResidentInfo((View resident info<br/>(for SOS/help)))
 
     UC_EditProfile((Edit authority public profile))
   end
@@ -138,8 +138,8 @@ flowchart LR
   Resident --> UC_Help
   Resident --> UC_SOS
 
-  UC_Help -. "<<include>>" .-> UC_ResidentInfo
-  UC_SOS -. "<<include>>" .-> UC_ResidentInfo
+  UC_Help -. include .-> UC_ResidentInfo
+  UC_SOS -. include .-> UC_ResidentInfo
 ```
 
 ---
@@ -156,11 +156,11 @@ flowchart LR
     UC_Login((Log in))
 
     UC_ResidentCode((Resident views own unique code))
-    UC_Link((Link caretaker to resident\n(using code)))
+    UC_Link((Link caretaker to resident<br/>(using code)))
 
     UC_ViewInfo((View linked resident info))
-    UC_Locate((Locate resident\n(consent-based)))
-    UC_Alert((Alert resident\n(consent-based)))
+    UC_Locate((Locate resident<br/>(consent-based)))
+    UC_Alert((Alert resident<br/>(consent-based)))
 
     UC_AltContact((Set / accept alternative contact))
   end
@@ -176,7 +176,7 @@ flowchart LR
   Resident --> UC_ResidentCode
   Resident --> UC_Link
 
-  UC_Link -. "<<include>>" .-> UC_ResidentCode
+  UC_Link -. include .-> UC_ResidentCode
 ```
 
 ---
