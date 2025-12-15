@@ -19,7 +19,6 @@ Supporting/external services (optional in diagrams):
 
 ## Use-case diagrams
 
-> GitHub Mermaid is strict about node text. To maximize compatibility, the diagrams below use **single-line node labels** (no `\n` and no HTML like `<br>`).
 
 ### Diagram 1 — Resident (core usage)
 
