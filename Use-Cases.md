@@ -19,7 +19,7 @@ Supporting/external services (optional in diagrams):
 
 ## Use-case diagrams
 
-> Note: GitHub Mermaid does **not** support `\n` inside node text. Use `<br/>` for line breaks.
+> GitHub Mermaid is strict about node text. To maximize compatibility, the diagrams below use **single-line node labels** (no `\n` and no HTML like `<br>`).
 
 ### Diagram 1 — Resident (core usage)
 
@@ -34,7 +34,7 @@ flowchart LR
     UC_Join((Join neighborhood))
     UC_ViewNeighborhood((View neighborhood info))
 
-    UC_Profile((Manage resident profile<br/>(personal/health)))
+    UC_Profile((Manage resident profile - personal/health))
     UC_Report((Report incident))
     UC_Map((View incidents map))
     UC_Details((View incident details))
@@ -42,7 +42,7 @@ flowchart LR
     UC_AuthList((Browse authorities))
     UC_AuthInfo((View authority info))
     UC_Chat((Chat with authority))
-    UC_Help((Request help<br/>(non-emergency)))
+    UC_Help((Request help - non-emergency))
     UC_SOS((SOS emergency request))
 
     UC_Broadcast((Receive broadcast / alerts))
@@ -89,7 +89,7 @@ flowchart LR
 
     UC_Verify((Verify or remove incident))
     UC_Broadcast((Send broadcast message))
-    UC_EditAuthority((Edit authority information<br/>(in neighborhood)))
+    UC_EditAuthority((Edit authority information in neighborhood))
     UC_Roles((Promote / demote moderators))
   end
 
@@ -116,12 +116,12 @@ flowchart LR
     UC_Register((Register authority account))
     UC_Login((Log in))
 
-    UC_Map((View incidents map<br/>(filters, distance)))
+    UC_Map((View incidents map - filters and distance))
     UC_Chat((Chat with resident))
 
     UC_Help((Handle help request))
     UC_SOS((Handle SOS request))
-    UC_ResidentInfo((View resident info<br/>(for SOS/help)))
+    UC_ResidentInfo((View resident info for SOS/help))
 
     UC_EditProfile((Edit authority public profile))
   end
@@ -156,11 +156,11 @@ flowchart LR
     UC_Login((Log in))
 
     UC_ResidentCode((Resident views own unique code))
-    UC_Link((Link caretaker to resident<br/>(using code)))
+    UC_Link((Link caretaker to resident using code))
 
     UC_ViewInfo((View linked resident info))
-    UC_Locate((Locate resident<br/>(consent-based)))
-    UC_Alert((Alert resident<br/>(consent-based)))
+    UC_Locate((Locate resident - consent-based))
+    UC_Alert((Alert resident - consent-based))
 
     UC_AltContact((Set / accept alternative contact))
   end
