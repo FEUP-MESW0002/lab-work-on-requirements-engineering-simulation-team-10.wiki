@@ -19,6 +19,7 @@ Supporting/external services (optional in diagrams):
 
 ## Use-case diagrams
 
+> GitHub Mermaid is strict about node text. To maximize compatibility, the diagrams below use **single-line node labels** (no `\n` and no HTML like `<br>`).
 
 ### Diagram 1 — Resident (core usage)
 
@@ -107,38 +108,23 @@ flowchart LR
 ### Diagram 3 — Authority (monitoring + communication)
 
 ```mermaid
-flowchart LR
-  Authority[Authority]
-  Resident[Resident]
+flowchart TB
+  A[Authority]
+  UC_Map((View incidents map))
+  UC_Filters((Filter incidents))
+  UC_Details((View incident details))
+  UC_Handle((Handle SOS/help requests))
+  UC_ResidentInfo((View resident info))
+  UC_EditInfo((Edit authority information))
 
-  subgraph System["Neighborhood Safety Platform"]
-    UC_Register((Register authority account))
-    UC_Login((Log in))
+  A --> UC_Map
+  UC_Map -. include .-> UC_Filters
+  UC_Map -. include .-> UC_Details
 
-    UC_Map((View incidents map - filters and distance))
-    UC_Chat((Chat with resident))
+  A --> UC_Handle
+  UC_Handle -. include .-> UC_ResidentInfo
 
-    UC_Help((Handle help request))
-    UC_SOS((Handle SOS request))
-    UC_ResidentInfo((View resident info for SOS/help))
-
-    UC_EditProfile((Edit authority public profile))
-  end
-
-  Authority --> UC_Register
-  Authority --> UC_Login
-  Authority --> UC_Map
-  Authority --> UC_Chat
-  Authority --> UC_Help
-  Authority --> UC_SOS
-  Authority --> UC_EditProfile
-
-  Resident --> UC_Chat
-  Resident --> UC_Help
-  Resident --> UC_SOS
-
-  UC_Help -. include .-> UC_ResidentInfo
-  UC_SOS -. include .-> UC_ResidentInfo
+  A --> UC_EditInfo
 ```
 
 ---
@@ -330,28 +316,56 @@ Each use case is linked to its most relevant issues using the **issue number** a
 
 ## Textual use cases (Scenario issues)
 
-The following scenario issues contain the detailed narratives and flows that operationalize core requirements:
+The detailed step-by-step use cases are maintained as **Scenario** issues (SCN-XXX).
+This keeps narrative flows traceable to the requirements baseline and easy to review/update.
 
-- **#8 SCN-001** Submit a basic incident
-- **#54 SCN-002** Moderator verifies reported incident
-- **#55 SCN-003** Moderators edit authority information
-- **#56 SCN-004** Moderator edits neighborhood information
-- **#57 SCN-005** Moderator accesses the neighborhood’s unique code
-- **#58 SCN-006** Moderator sends broadcast message
+### Account & onboarding
+- **SCN-015**: Resident/Moderator/Caretaker registration — #75
+- **SCN-016**: Resident/Moderator/Caretaker/Authority log-in — #76
+- **SCN-017**: Authority registration — #77
+- **SCN-013**: Resident enrolls in a neighborhood — #72
 
----
+### Neighborhood information & management
+- **SCN-014**: Resident access neighborhood information — #73
+- **SCN-004**: Moderator edits neighborhood information — #56
+- **SCN-005**: Moderator accesses the neighborhood's unique code — #57
+
+### Incident reporting & awareness
+- **SCN-001**: Submit a basic incident — #8
+- **SCN-007**: Resident fast, easy incident visualization — #64
+- **SCN-008**: Authority fast, easy incident visualization — #65
+
+### Moderation & communication
+- **SCN-002**: Moderator verifies reported incident — #54
+- **SCN-006**: Moderator sends broadcast message — #58
+- **SCN-003**: Moderators edit authority information — #55
+
+### Help & SOS requests
+- **SCN-009**: Resident help request — #68
+- **SCN-010**: Resident SOS request — #69
+- **SCN-011**: Authority receives help request — #70
+- **SCN-012**: Authority receives SOS request — #71
+
+### Caretaker support
+- **SCN-018**: Caretaker relates to resident — #78
 
 ## Goal coverage (summary)
 
-- **#4 G-001 Fast, easy incident reporting** → UC-12, UC-13, UC-14
-- **#46 G-002 Neighborhood management** → UC-06, UC-08, UC-09, UC-10, UC-11
-- **#47 G-003 Vulnerable residents care** → UC-25 to UC-30
-- **#48 G-004 Enrolling in a neighborhood** → UC-07, UC-10
-- **#50 G-005 Stakeholder communication** → UC-16, UC-19, UC-20, UC-21
-- **#51 G-006 Account management** → UC-01 to UC-05
-- **#52 G-007 SOS/Help requests** → UC-20, UC-21, UC-22
+This section shows how the primary goals are covered by the core use cases from the catalog above.
 
----
+- **G-001** (#4) — Fast, easy incident reporting: UC-11, UC-12
+- **G-002** (#46) — Neighborhood management: UC-06, UC-07, UC-08, UC-09, UC-10
+- **G-003** (#47) — Vulnerable residents are given the special care they require: UC-18, UC-19, UC-26, UC-27
+- **G-004** (#48) — Enrolling in a neighborhood: UC-05, UC-10
+- **G-005** (#50) — Means of interacting and communication between stakeholders are provided: UC-23, UC-24, UC-25
+- **G-006** (#51) — Account Management: UC-01, UC-02, UC-03, UC-04
+- **G-007** (#52) — Residents can make SOS/Help requests: UC-20, UC-21
+- **G-008** (#63) — Fast, easy incident visualization: UC-13, UC-14, UC-22
+- **G-009** (#67) — Fast, easy incident verification: UC-15, UC-16, UC-17
+- **G-010** (#74) — Access to neighborhood information: UC-10
+
+Notes:
+- Closed/legacy goals are intentionally excluded from this summary (e.g., deprecated items).
 
 ## Supporting system capabilities (not modeled as use cases)
 
