@@ -134,40 +134,6 @@ Scenarios validate requirements via their **Verifies** links.
 | [SCN-017](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/77) | Authority registration | [REQ-STK-025](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/36) |
 | [SCN-018](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/78) | Caretaker relates to resident | [REQ-STK-009](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/16) |
 
-## Completeness checks
-The items below are still valid, but need a quick pass for maximum grading.
-
-### Requirements missing priority
-- [REQ-SYS-005](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/60) — System can persist neighborhood information
-- [REQ-SYS-004](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/59) — System can persist user information
-
-### Requirements not yet linked to a supporting goal (Supports: —)
-- [REQ-STK-036](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/66) — Authorities can access incident's information
-- [REQ-SYS-003](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/31) — Verify user's address documentation
-- [REQ-SYS-002](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/23) — System can send push notifications
-- [REQ-QLT-002](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/19) — Application provides consistent availability
-- [REQ-STK-010](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/18) — Authorities access to resident's information in Help request
-
-### Requirements not yet validated by a scenario (Verified by: —)
-- [REQ-SYS-007](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/62) — System allows exchange of messages
-- [REQ-SYS-006](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/61) — System can display geographic information on a map
-- [REQ-SYS-005](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/60) — System can persist neighborhood information
-- [REQ-SYS-004](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/59) — System can persist user information
-- [REQ-STK-035](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/53) — Authorities can edit their own information
-- [REQ-STK-032](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/43) — Residents can access a authority information
-- [REQ-STK-030](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/41) — ⁠⁠Residents can chat with a authority
-- [REQ-STK-028](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/39) — ⁠Residents can access a list of authorities
-- [REQ-SYS-003](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/31) — Verify user's address documentation
-- [REQ-STK-020](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/30) — Moderator can create a neighborhood
-- [REQ-STK-019](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/29) — Moderators can promote and demote another resident from/to moderator
-- [REQ-STK-018](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/27) — Resident access to unique code
-- [REQ-SYS-002](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/23) — System can send push notifications
-- [REQ-STK-012](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/21) — Caretakers alert vulnerable resident
-- [REQ-STK-011](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/20) — Caretakers locate vulnerable resident
-- [REQ-QLT-002](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/19) — Application provides consistent availability
-- [REQ-STK-010](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/18) — Authorities access to resident's information in Help request
-- [REQ-STK-006](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/14) — Caretakers access to resident's information
-- [REQ-STK-005](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/13) — Edit resident's information
 
 ## Deprecated or closed items
 Deprecated/closed issues remain in GitHub for history. The active baseline is the **OPEN** requirements listed above.
