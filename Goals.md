@@ -1,238 +1,243 @@
 # Goals
 
-Goals describe *why* the system exists and what outcomes we want to achieve. They drive the requirements and provide a basis for prioritization and validation.
+This page lists the **core goals** of the Neighborhood Safety application. Goals capture the main outcomes we want for stakeholders and drive the requirements and scenarios.
 
-All goals are tracked as GitHub issues with the `G-xxx` identifier and the `type:goal` label (see each goal’s canonical issue reference below).
+## Goal overview
 
-## Goal model
+| Goal | Title | Issue | Priority | Status |
+|---|---|---:|---|---|
+| G-001 | Fast, easy incident reporting | #4 | critical | proposed |
+| G-002 | Neighborhood management | #46 | critical | proposed |
+| G-003 | Vulnerable residents are given the special care they require | #47 | low | proposed |
+| G-004 | Enrolling in a neighborhood | #48 | critical | proposed |
+| G-005 | Means of interacting and communication between stakeholders are provided | #50 | critical | proposed |
+| G-006 | Account Management | #51 | high | proposed |
+| G-007 | Residents can make SOS/Help requests | #52 | high | proposed |
+| G-008 | Fast, easy incident visualization | #63 | critical | proposed |
+| G-009 | Fast, easy incident verification | #67 | high | proposed |
+| G-010 | Access to neighborhood information | #74 | medium | proposed |
+
+## Goal map
 
 ```mermaid
 graph TD
-  V["Vision: safer neighborhoods through trusted reporting, relevant alerts, and coordinated response"]
-  V --> G001["G-001 Fast easy incident reporting"]
+  V["Vision: safer neighborhoods through trusted reporting, relevant alerts, and coordination"]
+  V --> G001["G-001 Fast, easy incident reporting"]
   V --> G002["G-002 Neighborhood management"]
-  V --> G003["G-003 Special care for vulnerable residents"]
+  V --> G003["G-003 Vulnerable residents are given the special care they require"]
   V --> G004["G-004 Enrolling in a neighborhood"]
   V --> G005["G-005 Means of interacting and communication between stakeholders are provided"]
-  V --> G006["G-006 Users can manage their account"]
-  V --> G007["G-007 SOS and Help Requests"]
-  V --> G008["G-008 Reporting and visualization of incidents"]
-  V --> G009["G-009 Incident verification"]
+  V --> G006["G-006 Account Management"]
+  V --> G007["G-007 Residents can make SOS and Help requests"]
+  V --> G008["G-008 Fast, easy incident visualization"]
+  V --> G009["G-009 Fast, easy incident verification"]
   V --> G010["G-010 Access to neighborhood information"]
 ```
 
-## Goals overview
-
-| Goal | Title | Issue | Priority | Status | Main stakeholders | Key supporting issues |
-|---|---|---|---|---|---|---|
-| G-001 | Fast, easy incident reporting | #4 | critical | proposed | Residents | #5, #6, #7, #8 |
-| G-002 | Neighborhood management | #46 | high | proposed | Community moderators, Residents | #28, #29 |
-| G-003 | Special care for vulnerable residents | #47 | high | proposed | Caretakers, Residents | #20, #21, #22 |
-| G-004 | Enrolling in a neighborhood | #48 | critical | proposed | Community moderators, Residents | #23, #24 |
-| G-005 | Means of interacting and communication between stakeholders are provided | #50 | high | proposed | Authority, Community moderators, Residents | #30, #31, #32 |
-| G-006 | Users can manage their account | #51 | high | proposed | Authority, Caretakers, Community moderators, Residents | #33, #34, #35 |
-| G-007 | SOS and Help Requests | #52 | critical | proposed | Authority, Caretakers, Residents | #37 |
-| G-008 | Reporting and visualization of incidents | #63 | high | proposed | Community moderators, Residents | #25, #26, #45 |
-| G-009 | Incident verification | #67 | high | proposed | Community moderators | #44 |
-| G-010 | Access to neighborhood information | #74 | medium | proposed | Community moderators, Residents | #49, #50 |
-
 ## Goal details
 
-## G-001 — Fast, easy incident reporting
+### G-001 — Fast, easy incident reporting
 **Canonical issue:** #4  
-**Status:** Proposed • **Priority:** Critical  
-**Primary stakeholders:** Residents
+**Priority:** critical • **Status:** proposed
 
-### Goal statement
-Residents can quickly and easily report local safety incidents with accurate location and category.
+**Goal statement**  
+Residents can report an incident quickly with type, location, photo/video, and a short note.
 
-### Success criteria / KPIs
-- Time to create an incident report is under 2 minutes for 80 percent of users.
-- At least 90 percent of submitted reports include a valid location and category.
-- New incidents are visible to relevant residents within 30 seconds.
+**Success criteria / KPIs**
+- P50 submit time ≤ 60s; P95 ≤ 120s
+- Drop-off rate < 15%
+- Form error rate < 2%
 
-### Traceability
-**Supported by stakeholder requirements:**
-- #5 — REQ-STK-001: Residents can report a basic incident quickly
-- #7 — REQ-QLT-020: The application should be fast and accessible for reporting incidents
-
-**Supported by system requirements:**
-- #6 — REQ-SYS-001: Incident creation endpoint
-
-**Validated by scenarios:**
-- #8 — SCN-001: Resident submits a basic incident report
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #5 — REQ-STK-001: One-screen incident report
+- **System requirements:**
+  - #6 — REQ-SYS-001: Incident form & create endpoint
+- **Quality requirements:**
+  - #7 — REQ-QLT-020: Fast & accessible reporting
+- **Scenarios:**
+  - #8 — SCN-001: Submit a basic incident
 
 
-## G-002 — Neighborhood management
+### G-002 — Neighborhood management
 **Canonical issue:** #46  
-**Status:** Proposed • **Priority:** High  
-**Primary stakeholders:** Community moderators, Residents
+**Priority:** critical • **Status:** proposed
 
-### Goal statement
-Neighborhoods should remain reliable, safe, and organized through clear membership management and moderation capabilities.
+**Goal statement**  
+Neighborhood creation and management should be available for those who are responsible for it.
 
-### Success criteria / KPIs
-- A moderator can remove a reported incident post within 60 seconds of review.
-- Less than 5 percent of neighborhoods have unresolved abusive content after 24 hours.
+**Success criteria / KPIs**
+- [ ] People in charge can easily create and manage neighborhoods.
+- [ ] Changes to neighborhoods are saved and shown correctly in the system.
+- [ ] Moderators can manage roles and communicate with residents smoothly.
+- [ ] Only authorized users can manage neighborhoods.
 
-### Traceability
-**Supported by stakeholder requirements:**
-- #28 — REQ-STK-024: Moderators can manage a neighborhood
-- #29 — REQ-STK-025: Residents can see who the neighborhood moderators are
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #28 — REQ-STK-018: Moderators can send broadcast messages
+  - #29 — REQ-STK-019: Moderators can promote and demote another resident from/to moderator
+  - #30 — REQ-STK-020: Moderator can create a neighborhood
+  - #38 — REQ-STK-027: Moderators can edit the neighborhood information
 
 
-## G-003 — Special care for vulnerable residents
+### G-003 — Vulnerable residents are given the special care they require
 **Canonical issue:** #47  
-**Status:** Proposed • **Priority:** High  
-**Primary stakeholders:** Caretakers, Residents
+**Priority:** low • **Status:** proposed
 
-### Goal statement
-Provide tools for vulnerable residents and their caretakers to receive the right alerts and coordinate assistance when needed.
+**Goal statement**  
+Vulnerable residents (and caretakers) are given all the tools necessary to facilitate the interaction between them, being the caretaker the main responsible for the vulnerable residents they're associated with.
 
-### Success criteria / KPIs
-- Caretakers receive at least 95 percent of critical alerts related to their linked residents within 1 minute.
-- The number of missed relevant alerts for vulnerable residents is below 5 percent.
+**Success criteria / KPIs**
+- [ ] Caretakers have timely access to the information and tools needed to support residents in their daily needs.
+- [ ] Vulnerable residents can reliably receive assistance, guidance, and alerts from their assigned caretakers.
+- [ ] The system ensures that only authorized caretakers can view or manage a vulnerable resident’s data.
+- [ ] The experience for both residents and caretakers promotes safety, trust, and ease of coordination.
 
-### Traceability
-**Supported by stakeholder requirements:**
-- #20 — REQ-STK-016: Residents can opt into vulnerable resident support
-- #21 — REQ-STK-017: Caretakers are notified for critical incidents
-- #22 — REQ-STK-018: Caretakers can manage the linked resident profile
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #14 — REQ-STK-006: Caretakers access to resident's information
+  - #16 — REQ-STK-009: Caretaker relate to resident
+  - #20 — REQ-STK-011: Caretakers locate vulnerable resident
+  - #21 — REQ-STK-012: Caretakers alert vulnerable resident
 
 
-## G-004 — Enrolling in a neighborhood
+### G-004 — Enrolling in a neighborhood
 **Canonical issue:** #48  
-**Status:** Proposed • **Priority:** Critical  
-**Primary stakeholders:** Community moderators, Residents
+**Priority:** critical • **Status:** proposed
 
-### Goal statement
-Residents can easily join or create a neighborhood with appropriate verification to maintain trust and relevance.
+**Goal statement**  
+Soon-to-be-resident users should have a means of enrolling in their neighborhood inside the application, while the responsibles for the neighborhood should have a means of providing them access to join it.
 
-### Success criteria / KPIs
-- 80 percent of users can join or create a neighborhood in under 3 minutes.
-- Less than 2 percent of neighborhoods report fake or invalid members.
+**Success criteria / KPIs**
+- [ ] Users can easily enroll in their neighborhood through the app.
+- [ ] Moderators can give access to new residents.
+- [ ] Neighborhood information is available to users who are joining.
+- [ ] Only authorized users can grant or receive access to a neighborhood.
 
-### Traceability
-**Supported by stakeholder requirements:**
-- #23 — REQ-STK-019: Residents can create a neighborhood
-- #24 — REQ-STK-020: Residents can request to join a neighborhood
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #27 — REQ-STK-018: Resident access to unique code
+  - #33 — REQ-STK-023: User can join a neighborhood
+  - #34 — REQ-STK-024: Moderators can access the neighborhood unique code
 
 
-## G-005 — Means of interacting and communication between stakeholders are provided
+### G-005 — Means of interacting and communication between stakeholders are provided
 **Canonical issue:** #50  
-**Status:** Proposed • **Priority:** High  
-**Primary stakeholders:** Authority, Community moderators, Residents
+**Priority:** critical • **Status:** proposed
 
-### Goal statement
-Enable timely and structured communication between residents, moderators, and authorities so incidents can be understood, coordinated, and resolved.
+**Goal statement**  
+The different stakeholders should have a means of interacting with each other, based on their responsibilities and rights in the context of the neighborhood they're associated with.
 
-### Success criteria / KPIs
-- Residents can contact an authority and get an acknowledgement within 10 minutes.
-- At least 90 percent of authority notifications include incident summary and location.
+**Success criteria / KPIs**
+- [ ] Stakeholders can easily communicate with each other within the app, following their roles.
+- [ ] Access to contact or information is based on each stakeholder’s role.
+- [ ] Residents can view and interact with relevant authorities when needed.
+- [ ] Information shared between stakeholders is accurate and up to date.
 
-### Traceability
-**Supported by stakeholder requirements:**
-- #30 — REQ-STK-026: Residents can communicate with other residents
-- #31 — REQ-STK-027: Residents can notify authorities
-- #32 — REQ-STK-028: Authorities can respond to incidents
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #39 — REQ-STK-028: Residents can access a list of authorities
+  - #40 — REQ-STK-029: Moderators can edit authority information
+  - #41 — REQ-STK-030: Residents can chat with a authority
+  - #43 — REQ-STK-032: Residents can access a authority information
+  - #53 — REQ-STK-035: Authorities can edit their own information
 
 
-## G-006 — Users can manage their account
+### G-006 — Account Management
 **Canonical issue:** #51  
-**Status:** Proposed • **Priority:** High  
-**Primary stakeholders:** Authority, Caretakers, Community moderators, Residents
+**Priority:** high • **Status:** proposed
 
-### Goal statement
-Allow users to create, update, and secure their account so the system can provide trusted identity and personalized experiences.
+**Goal statement**  
+Users of all types shall have a means of creating, using, and managing the account associated with their role in the neighborhood. This can include differences in the process between the different stakeholders.
 
-### Success criteria / KPIs
-- Users can reset their password successfully within 2 minutes.
-- Login success rate is above 98 percent.
-- Account information changes are reflected across the app within 30 seconds.
+**Success criteria / KPIs**
+- [ ] Users can create accounts that match their role in the neighborhood.
+- [ ] Users can log in and access their accounts easily.
+- [ ] Users can view and update their account information as needed.
+- [ ] Account management supports differences between stakeholder roles.
 
-### Traceability
-**Supported by stakeholder requirements:**
-- #33 — REQ-STK-029: Residents can manage their profile
-- #34 — REQ-STK-030: Residents can manage notification preferences
-- #35 — REQ-STK-031: Users can delete their account
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #10 — REQ-STK-002: Save resident's information
+  - #13 — REQ-STK-005: Edit resident's information
+  - #15 — REQ-STK-008: Caretaker's registration
+  - #24 — REQ-STK-014: Residents have an alternative resident contact
+  - #32 — REQ-STK-021: User's registration
+  - #35 — REQ-STK-022: User log in
+  - #36 — REQ-STK-025: Authorities' registration
+  - #42 — REQ-STK-031: Authorities' log in
 
 
-## G-007 — SOS and Help Requests
+### G-007 — Residents can make SOS/Help requests
 **Canonical issue:** #52  
-**Status:** Proposed • **Priority:** Critical  
-**Primary stakeholders:** Authority, Caretakers, Residents
+**Priority:** high • **Status:** proposed
 
-### Goal statement
-Residents can create SOS or help requests to quickly reach the appropriate responders (authorities and/or caretakers) with enough context to act.
+**Goal statement**  
+Given the nature of the application, it's crucial for residents to be able to make SOS (emergencies) or regular help requests to the respective authorities, depending on the help they require.
 
-### Success criteria / KPIs
-- An SOS request reaches the intended recipients within 15 seconds.
-- At least 95 percent of SOS requests include a valid location.
-- The user receives feedback (acknowledgement or next steps) within 2 minutes.
+**Success criteria / KPIs**
+- [ ] Residents can easily request help depending on the emergency type.
+- [ ] Requests reach the appropriate authorities.
+- [ ] Authorities have access to the information needed to respond effectively.
 
-### Traceability
-**Supported by stakeholder requirements:**
-- #37 — REQ-STK-033: Residents can request help
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #11 — REQ-STK-003: Residents contact SOS emergency contact
+  - #12 — REQ-STK-004: Residents can make help request
+  - #17 — REQ-STK-007: Authorities access to resident's information in SOS contact
 
 
-## G-008 — Reporting and visualization of incidents
+### G-008 — Fast, easy incident visualization
 **Canonical issue:** #63  
-**Status:** Proposed • **Priority:** High  
-**Primary stakeholders:** Community moderators, Residents
+**Priority:** critical • **Status:** proposed
 
-### Goal statement
-Residents and moderators can view incidents clearly (by location, type, and time) to understand what is happening in their neighborhood.
+**Goal statement**  
+Residents and Authorities can visualize incidents and their information.
 
-### Success criteria / KPIs
-- Incident list and map load in under 2 seconds on a typical mobile connection.
-- Users can find a specific incident by filters in under 30 seconds.
+**Success criteria / KPIs**
+- [ ] Residents can access a map with incidents.
+- [ ] Authorities can access a map with incidents.
 
-### Traceability
-**Supported by stakeholder requirements:**
-- #25 — REQ-STK-021: Residents can view a list of recent incidents
-- #26 — REQ-STK-022: Residents can view incidents on a map
-- #45 — REQ-STK-041: Residents can view incident details
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #25 — REQ-STK-015: Residents can access map with incidents
+  - #26 — REQ-STK-016: Residents can access incident's information
+  - #45 — REQ-STK-034: Authorities can access map of incidents
 
 
-## G-009 — Incident verification
+### G-009 — Fast, easy incident verification
 **Canonical issue:** #67  
-**Status:** Proposed • **Priority:** High  
-**Primary stakeholders:** Community moderators
+**Priority:** high • **Status:** proposed
 
-### Goal statement
-Incidents can be verified to improve trust and reduce misinformation within the neighborhood.
+**Goal statement**  
+Community Moderators can verify incidents to prove they are real.
 
-### Success criteria / KPIs
-- 80 percent of high-severity incidents are verified or rejected within 30 minutes.
-- Verified incidents have a lower duplicate report rate than unverified ones.
+**Success criteria / KPIs**
+- [ ] Moderators can verify incidents.
 
-### Traceability
-**Supported by stakeholder requirements:**
-- #44 — REQ-STK-040: Moderators can mark incidents as verified or unverified
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #44 — REQ-STK-033: Moderators can 'verify' a incident
 
 
-## G-010 — Access to neighborhood information
+### G-010 — Access to neighborhood information
 **Canonical issue:** #74  
-**Status:** Proposed • **Priority:** Medium  
-**Primary stakeholders:** Community moderators, Residents
+**Priority:** medium • **Status:** proposed
 
-### Goal statement
-Residents can access key neighborhood information (rules, contacts, emergency info, and moderators) to understand how the community operates and what to do in urgent situations.
+**Goal statement**  
+Residents should be able to view informations of their neighborhoods.
 
-### Success criteria / KPIs
-- 90 percent of users can find neighborhood emergency info in under 30 seconds.
-- Neighborhood rules and contacts are visible to all approved members.
+**Success criteria / KPIs**
+- [ ] Residents can see the information of the desired neighborhood
 
-### Traceability
-**Supported by stakeholder requirements:**
+**Traceability (related issues)**
+- **Stakeholder requirements:**
+  - #37 — REQ-STK-026: Users can access the neighborhood information
+
+
+## Deprecated / legacy items
+
+These issues are kept for history and are not part of the active goal set.
+
 - #49 — DEPRECATED: Reporting and visualization of incidents (duplicate of #48)
-- #50 — G-005: Means of interacting and communication between stakeholders are provided
 
-
-
-
-## Notes on traceability
-
-- **Supported by** links point from a goal to the requirements that operationalize it.
-- **Validated by** links point to scenarios that demonstrate the goal in realistic usage.
-- Not every goal is fully validated yet; gaps are visible through missing scenarios or missing links.
