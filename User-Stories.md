@@ -126,12 +126,6 @@ flowchart LR
   REQ025 --> SCN017
 ```
 
-## Deprecations and closed items
-
-The following stakeholder requirements exist in the issue history but are **closed** (kept here to avoid mismatches with “all REQ-STK” claims):
-
-- [REQ-STK-013 (#22)](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/22) — _closed_
-
 ## Notes for reviewers
 
 - Each user story links to its canonical **REQ-STK** issue (single source of truth for details and acceptance criteria).
