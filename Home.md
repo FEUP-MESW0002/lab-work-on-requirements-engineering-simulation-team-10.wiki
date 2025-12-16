@@ -5,6 +5,17 @@ an app where residents can report incidents, receive alerts, and communicate wit
 
 ---
 
+
+## Our team
+
+- **Afonso Pimenta** — up202502507@up.pt  
+- **Gonçalo Remelhe** — up202205318@up.pt  
+- **Mahmoud Mohammed Ali** — up202409902@up.pt  
+- **Nathália Couto** — up202510623@up.pt  
+
+---
+
+
 ## Quick navigation
 
 - **Project Overview** — scope, stakeholders, and how the system works at a high level  
@@ -16,14 +27,6 @@ an app where residents can report incidents, receive alerts, and communicate wit
 
 ---
 
-## Our team
-
-- **Afonso Pimenta** — up202502507@up.pt  
-- **Gonçalo Remelhe** — up202205318@up.pt  
-- **Mahmoud Mohammed Ali** — up202409902@up.pt  
-- **Nathália Couto** — up202510623@up.pt  
-
----
 
 ## How we manage requirements (Lean GitHub)
 
