@@ -73,11 +73,11 @@ The present SRS is based on the information provided in the following documents:
 
 | Document | Description |
 |---|---|
-| [Project Overview](Project-Overview.md) | Provides a high-level overview of the project, including its scope, stakeholders, and core capabilities. |
-| [Goals](Goals.md) | Lists the core goals of the Neighborhood Safety application. |
-| [Use Cases](Use-Cases.md) | Presents the use-case model of the application. |
-| [User Stories](User-Stories.md) | Lists the user stories for the application. |
-| [Requirements (Wiki)](Requirements.md) | Consolidates the stakeholder, system, and quality requirements. |
+| [Project Overview](Project-Overview) | Provides a high-level overview of the project, including its scope, stakeholders, and core capabilities. |
+| [Goals](Goals) | Lists the core goals of the Neighborhood Safety application. |
+| [Use Cases](Use-Cases) | Presents the use-case model of the application. |
+| [User Stories](User-Stories) | Lists the user stories for the application. |
+| [Requirements (Wiki)](Requirements) | Consolidates the stakeholder, system, and quality requirements. |
 | [Requirements (GitHub Issues)](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues) | GitHub Issues tracking the requirements mentioned above, in the Wiki. |
 
 ### 1.5 Overview

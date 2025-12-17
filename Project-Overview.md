@@ -91,13 +91,13 @@ The Wiki stores the more stable documentation (overview, use cases, diagrams), w
 
 To further explore our project's Wiki, you may navigate to the following pages:
 
-- [**Home**](Home.md) — welcome page project contextualization
-- (you are here) *[**Project Overview**](Project-Overview.md) — scope, stakeholders, and how the system works at a high level*
-- [**Goals**](Goals.md) — business goals (`G-XXX`)
-- [**Requirements**](Requirements.md) — stakeholder/system/quality requirements (`REQ-STK-XXX`, `REQ-SYS-XXX`, `REQ-QLT-XXX`)
-- [**Use Cases**](Use-Cases.md) — use case catalog + core diagrams (linked to scenarios)
-- [**Scenarios**](Scenarios.md) — textual use cases (`SCN-XXX`) and verification links
-- [**Software Requirements Specification**](Software-Requirements-Specification.md) — SRS document in markdown format
+- [**Home**](Home) — welcome page project contextualization
+- (you are here) *[**Project Overview**](Project-Overview) — scope, stakeholders, and how the system works at a high level*
+- [**Goals**](Goals) — business goals (`G-XXX`)
+- [**Requirements**](Requirements) — stakeholder/system/quality requirements (`REQ-STK-XXX`, `REQ-SYS-XXX`, `REQ-QLT-XXX`)
+- [**Use Cases**](Use-Cases) — use case catalog + core diagrams (linked to scenarios)
+- [**Scenarios**](Scenarios) — textual use cases (`SCN-XXX`) and verification links
+- [**Software Requirements Specification**](Software-Requirements-Specification) — SRS document in markdown format
 
 or use the sidebar to navigate between pages.
 
