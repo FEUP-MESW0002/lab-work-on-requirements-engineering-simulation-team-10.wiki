@@ -6,16 +6,16 @@ This page lists the **core goals** of the Neighborhood Safety application. Goals
 
 | Goal | Title | Issue | Priority | Status |
 |---|---|---:|---|---|
-| G-001 | Fast, easy incident reporting | #4 | critical | proposed |
-| G-002 | Neighborhood management | #46 | critical | proposed |
-| G-003 | Vulnerable residents are given the special care they require | #47 | low | proposed |
-| G-004 | Enrolling in a neighborhood | #48 | critical | proposed |
-| G-005 | Means of interacting and communication between stakeholders are provided | #50 | critical | proposed |
-| G-006 | Account Management | #51 | high | proposed |
-| G-007 | Residents can make SOS/Help requests | #52 | high | proposed |
-| G-008 | Fast, easy incident visualization | #63 | critical | proposed |
-| G-009 | Fast, easy incident verification | #67 | high | proposed |
-| G-010 | Access to neighborhood information | #74 | medium | proposed |
+| G-001 | Fast, easy incident reporting | [#4](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/4) | critical | proposed |
+| G-002 | Neighborhood management | [#46](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/46) | critical | proposed |
+| G-003 | Vulnerable residents are given the special care they require | [#47](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/47) | low | proposed |
+| G-004 | Enrolling in a neighborhood | [#48](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/48) | critical | proposed |
+| G-005 | Means of interacting and communication between stakeholders are provided | [#50](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/50) | critical | proposed |
+| G-006 | Account Management | [#51](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/51) | high | proposed |
+| G-007 | Residents can make SOS/Help requests | [#52](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/52) | high | proposed |
+| G-008 | Fast, easy incident visualization | [#63](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/63) | critical | proposed |
+| G-009 | Fast, easy incident verification | [#67](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/67) | high | proposed |
+| G-010 | Access to neighborhood information | [#74](https://github.com/FEUP-MESW0002/lab-work-on-requirements-engineering-simulation-team-10/issues/74) | medium | proposed |
 
 ## Goal map
 
