@@ -16,14 +16,19 @@ an app where residents can report incidents, receive alerts, and communicate wit
 ---
 
 
-## Quick navigation
+## Wiki Navigation
 
-- **Project Overview** — scope, stakeholders, and how the system works at a high level  
-- **Goals** — business goals (`G-XXX`)  
-- **Requirements** — stakeholder/system/quality requirements (`REQ-STK-XXX`, `REQ-SYS-XXX`, `REQ-QLT-XXX`)  
-- **Use Cases** — use case catalog + core diagrams (linked to scenarios)  
-- **Scenarios** — textual use cases (`SCN-XXX`) and verification links  
-- **Traceability** — how goals/requirements/scenarios/tasks connect (and where to find the links in GitHub issues)
+To further explore our project's Wiki, you may navigate to the following pages:
+
+- (you are here) *[**Home**](Home.md) — welcome page project contextualization* 
+- [**Project Overview**](Project-Overview.md) — scope, stakeholders, and how the system works at a high level
+- [**Goals**](Goals.md) — business goals (`G-XXX`)
+- [**Requirements**](Requirements.md) — stakeholder/system/quality requirements (`REQ-STK-XXX`, `REQ-SYS-XXX`, `REQ-QLT-XXX`)
+- [**Use Cases**](Use-Cases.md) — use case catalog + core diagrams (linked to scenarios)
+- [**Scenarios**](Scenarios.md) — textual use cases (`SCN-XXX`) and verification links
+- [**Software Requirements Specification**](Software-Requirements-Specification.md) — SRS document in markdown format
+
+or use the sidebar to navigate between pages.
 
 ---
 
